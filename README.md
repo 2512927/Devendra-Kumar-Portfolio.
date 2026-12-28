@@ -11,6 +11,6 @@
 3. Framework preset: None, Build command: खाली, Output directory: /
 4. Save and Deploy दबाएँ।
 
-## ज़रूरी: अपना असली पता डालें
-index.html, robots.txt और sitemap.xml में `https://devendra-kumar.pages.dev/` को Cloudflare से मिले पते से बदलें।
+## पता बदलें तो
+Cloudflare पर होस्ट करें तो index.html, robots.txt और sitemap.xml में पुराना पता बदल दें।
 फिर Google Search Console में साइट जोड़कर sitemap.xml सबमिट करें।
