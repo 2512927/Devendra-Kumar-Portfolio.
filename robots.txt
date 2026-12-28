@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devendra-kumar.pages.dev/sitemap.xml
